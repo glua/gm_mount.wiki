@@ -21,6 +21,21 @@ Unmounts the given searchPath in pathID.
 Prints a list of all active search paths to the console.
 
 ---
+## enums
+`FILESYSTEM_MOUNT` enums - returned from mount.Mount
+
+| Name | Value | Description |
+| ---- | ----- | ----------- |
+| `FILESYSTEM_MOUNT_OK` | 0 | The mount operation was successful. |
+| `FILESYSTEM_MOUNT_FAILED` | 1 | The mount operation was unsuccessful. |
+
+`PATH_ADD` enums - used in mount.Mount
+
+| Name | Value | Description |
+| ---- | ----- | ----------- |
+| `PATH_ADD_TO_HEAD` | 0 | Prioritize our content path over others. |
+| `PATH_ADD_TO_TAIL` | 1 | Prioritize other content paths over ours. |
+
 ## Example: Mounting Fistful of Frags!
 This can be done in any state, I just did it from the menu state for convenience.
 ```
