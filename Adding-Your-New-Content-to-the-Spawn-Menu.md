@@ -1,5 +1,5 @@
 Here's an example of what I use.
-```
+```lua
 require("mount")
 
 -- Fistful of Frags
