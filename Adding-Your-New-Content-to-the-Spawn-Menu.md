@@ -6,10 +6,10 @@ require("mount")
 do
 	local files, dirs = file.Find("*", "fof")
 	if #files == 0 and #dirs == 0 then
-		if mount.Mount("../Fistful of Frags/fof", "fof", 265630, PATH_ADD_TO_TAIL) ~= FILESYSTEM_MOUNT_OK then
+		if mount.Mount("../Fistful of Frags/fof", "fof", PATH_ADD_TO_TAIL, 265630) ~= FILESYSTEM_MOUNT_OK then
 			print("Error mounting fistful of frags folder")
 		end
-		if mount.Mount("../Fistful of Frags/fof/fof_dir.vpk", "fof", 265630, PATH_ADD_TO_TAIL) ~= FILESYSTEM_MOUNT_OK then
+		if mount.Mount("../Fistful of Frags/fof/fof_dir.vpk", "fof", PATH_ADD_TO_TAIL, 265630) ~= FILESYSTEM_MOUNT_OK then
 			print("Error mounting fistful of frags vpk")
 		end
 	end
@@ -19,7 +19,7 @@ end
 do
 	local files, dirs = file.Find("*", "thestanleyparable")
 	if #files == 0 and #dirs == 0 then
-		if mount.Mount("../The Stanley Parable/thestanleyparable", "thestanleyparable", 221910, PATH_ADD_TO_TAIL) ~= FILESYSTEM_MOUNT_OK then
+		if mount.Mount("../The Stanley Parable/thestanleyparable", "thestanleyparable", PATH_ADD_TO_TAIL, 221910) ~= FILESYSTEM_MOUNT_OK then
 			print("Erorr mounting the stanley parable folder")
 		end
 	end
